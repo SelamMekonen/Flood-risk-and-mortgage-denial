@@ -1,0 +1,97 @@
+applications 243,952; denied 22,222; denials with a reason 22,198; tracts 8,834; lenders 742
+  events: rate_collateral = 4,164
+  events: rate_insufficient_cash = 2,709
+  events: rate_credit_history = 2,052
+  events: rate_dti = 9,599
+[    3s] rate  inland   s1 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.187 [-0.459, +0.085] conv=True
+[    4s] rate  inland   s1 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.175 [-0.321, -0.030] conv=True
+[    5s] rate  inland   s1 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.043 [-0.095, +0.181] conv=True
+[    6s] rate  inland   s1 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.170 [-0.178, +0.519] conv=True
+        CONTRAST property-borrower rate inland s1: -0.576 pp [-1.074, -0.078] p=0.023
+[    7s] rate  inland   s2 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.123 [-0.393, +0.146] conv=True
+[    8s] rate  inland   s2 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.189 [-0.336, -0.043] conv=True
+[    9s] rate  inland   s2 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.096 [-0.036, +0.228] conv=True
+[   10s] rate  inland   s2 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.052 [-0.391, +0.286] conv=True
+        CONTRAST property-borrower rate inland s2: -0.356 pp [-0.846, +0.133] p=0.153
+[   12s] rate  inland   s3 collateral        N=211,538 events=4,160 G=8,798 lenders_dropped=494 Q5 vs Q1: -0.305 [-0.618, +0.008] conv=True
+[   14s] rate  inland   s3 insufficient_cash N=198,683 events=2,708 G=8,753 lenders_dropped=585 Q5 vs Q1: -0.092 [-0.287, +0.102] conv=True
+[   16s] rate  inland   s3 credit_history    N=209,177 events=2,051 G=8,774 lenders_dropped=535 Q5 vs Q1: -0.032 [-0.193, +0.130] conv=True
+[   18s] rate  inland   s3 dti               N=229,774 events=9,598 G=8,816 lenders_dropped=418 Q5 vs Q1: +0.023 [-0.280, +0.327] conv=True
+        CONTRAST property-borrower rate inland s3: -0.389 pp [-0.867, +0.089] p=0.110
+[   20s] rate  coastal  s1 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs None: +1.261 [+0.420, +2.102] conv=True
+[   21s] rate  coastal  s1 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs None: -0.332 [-0.682, +0.018] conv=True
+[   21s] rate  coastal  s1 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs None: -0.370 [-0.622, -0.118] conv=True
+[   22s] rate  coastal  s1 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs None: -0.426 [-1.166, +0.313] conv=True
+        CONTRAST property-borrower rate coastal s1: +1.726 pp [+0.493, +2.959] p=0.006
+[   23s] rate  coastal  s2 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs None: +1.606 [+0.681, +2.531] conv=True
+[   24s] rate  coastal  s2 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs None: -0.321 [-0.678, +0.037] conv=True
+[   25s] rate  coastal  s2 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs None: -0.242 [-0.554, +0.069] conv=True
+[   26s] rate  coastal  s2 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs None: -0.204 [-0.972, +0.564] conv=True
+        CONTRAST property-borrower rate coastal s2: +1.732 pp [+0.446, +3.017] p=0.008
+[   28s] rate  coastal  s3 collateral        N=211,538 events=4,160 G=8,798 lenders_dropped=494 Q5 vs None: +1.596 [+0.609, +2.584] conv=True
+[   30s] rate  coastal  s3 insufficient_cash N=198,683 events=2,708 G=8,753 lenders_dropped=585 Q5 vs None: -0.164 [-0.684, +0.356] conv=True
+[   32s] rate  coastal  s3 credit_history    N=209,177 events=2,051 G=8,774 lenders_dropped=535 Q5 vs None: -0.169 [-0.578, +0.239] conv=True
+[   33s] rate  coastal  s3 dti               N=229,774 events=9,598 G=8,816 lenders_dropped=418 Q5 vs None: -0.080 [-1.008, +0.848] conv=True
+        CONTRAST property-borrower rate coastal s3: +1.682 pp [+0.318, +3.045] p=0.016
+[   34s] rate  combined s1 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.197 [-0.468, +0.075] conv=True
+[   35s] rate  combined s1 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.199 [-0.346, -0.053] conv=True
+[   36s] rate  combined s1 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.038 [-0.100, +0.176] conv=True
+[   37s] rate  combined s1 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.156 [-0.193, +0.504] conv=True
+        CONTRAST property-borrower rate combined s1: -0.590 pp [-1.088, -0.092] p=0.020
+[   38s] rate  combined s2 collateral        N=243,952 events=4,164 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.131 [-0.400, +0.138] conv=True
+[   39s] rate  combined s2 insufficient_cash N=243,952 events=2,709 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.213 [-0.361, -0.065] conv=True
+[   40s] rate  combined s2 credit_history    N=243,952 events=2,052 G=8,834 lenders_dropped=  0 Q5 vs Q1: +0.094 [-0.038, +0.226] conv=True
+[   41s] rate  combined s2 dti               N=243,952 events=9,599 G=8,834 lenders_dropped=  0 Q5 vs Q1: -0.056 [-0.395, +0.282] conv=True
+        CONTRAST property-borrower rate combined s2: -0.382 pp [-0.871, +0.108] p=0.126
+[   43s] rate  combined s3 collateral        N=211,538 events=4,160 G=8,798 lenders_dropped=494 Q5 vs Q1: -0.305 [-0.617, +0.008] conv=True
+[   45s] rate  combined s3 insufficient_cash N=198,683 events=2,708 G=8,753 lenders_dropped=585 Q5 vs Q1: -0.119 [-0.314, +0.077] conv=True
+[   47s] rate  combined s3 credit_history    N=209,177 events=2,051 G=8,774 lenders_dropped=535 Q5 vs Q1: -0.034 [-0.196, +0.128] conv=True
+[   49s] rate  combined s3 dti               N=229,774 events=9,598 G=8,816 lenders_dropped=418 Q5 vs Q1: +0.018 [-0.285, +0.320] conv=True
+        CONTRAST property-borrower rate combined s3: -0.407 pp [-0.884, +0.071] p=0.095
+[   49s] share inland   s1 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.368 [-3.998, +1.263] conv=True
+[   49s] share inland   s1 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.507 [-2.964, -0.051] conv=True
+[   49s] share inland   s1 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs Q1: +0.796 [-0.635, +2.227] conv=True
+[   50s] share inland   s1 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs Q1: +3.351 [+0.485, +6.217] conv=True
+        CONTRAST property-borrower share inland s1: -7.022 pp [-12.410, -1.634] p=0.011
+[   50s] share inland   s2 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs Q1: -0.909 [-3.446, +1.629] conv=True
+[   50s] share inland   s2 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.737 [-3.214, -0.260] conv=True
+[   50s] share inland   s2 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs Q1: +1.209 [-0.209, +2.628] conv=True
+[   50s] share inland   s2 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs Q1: +1.972 [-0.306, +4.250] conv=True
+        CONTRAST property-borrower share inland s2: -5.827 pp [-10.572, -1.082] p=0.016
+[   50s] share inland   s3 collateral        N= 20,363 events=4,122 G=6,559 lenders_dropped=205 Q5 vs Q1: -1.639 [-4.072, +0.794] conv=True
+[   50s] share inland   s3 insufficient_cash N= 19,895 events=2,701 G=6,398 lenders_dropped=274 Q5 vs Q1: +0.593 [-1.187, +2.374] conv=True
+[   51s] share inland   s3 credit_history    N= 20,959 events=2,035 G=6,508 lenders_dropped=233 Q5 vs Q1: +0.453 [-0.975, +1.881] conv=True
+[   51s] share inland   s3 dti               N= 21,832 events=9,515 G=6,618 lenders_dropped=155 Q5 vs Q1: +1.441 [-0.636, +3.518] conv=True
+        CONTRAST property-borrower share inland s3: -2.939 pp [-7.225, +1.346] p=0.179
+[   51s] share coastal  s1 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs None: +16.051 [+8.684, +23.418] conv=True
+[   51s] share coastal  s1 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs None: -3.058 [-7.150, +1.035] conv=True
+[   51s] share coastal  s1 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs None: -3.699 [-6.631, -0.767] conv=True
+[   51s] share coastal  s1 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs None: -2.027 [-9.375, +5.321] conv=True
+        CONTRAST property-borrower share coastal s1: +18.719 pp [+4.190, +33.248] p=0.012
+[   51s] share coastal  s2 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs None: +15.531 [+8.763, +22.299] conv=True
+[   52s] share coastal  s2 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs None: -3.720 [-7.567, +0.128] conv=True
+[   52s] share coastal  s2 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs None: -3.366 [-6.501, -0.232] conv=True
+[   52s] share coastal  s2 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs None: +2.157 [-3.450, +7.764] conv=True
+        CONTRAST property-borrower share coastal s2: +13.021 pp [+0.975, +25.067] p=0.034
+[   52s] share coastal  s3 collateral        N= 20,363 events=4,122 G=6,559 lenders_dropped=205 Q5 vs None: +8.148 [+2.073, +14.223] conv=True
+[   52s] share coastal  s3 insufficient_cash N= 19,895 events=2,701 G=6,398 lenders_dropped=274 Q5 vs None: -3.448 [-7.434, +0.538] conv=True
+[   52s] share coastal  s3 credit_history    N= 20,959 events=2,035 G=6,508 lenders_dropped=233 Q5 vs None: -1.578 [-5.252, +2.095] conv=True
+[   53s] share coastal  s3 dti               N= 21,832 events=9,515 G=6,618 lenders_dropped=155 Q5 vs None: +0.078 [-5.288, +5.445] conv=True
+        CONTRAST property-borrower share coastal s3: +6.200 pp [-4.240, +16.640] p=0.244
+[   53s] share combined s1 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.341 [-3.963, +1.281] conv=True
+[   53s] share combined s1 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.686 [-3.154, -0.217] conv=True
+[   53s] share combined s1 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs Q1: +0.809 [-0.621, +2.239] conv=True
+[   53s] share combined s1 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs Q1: +3.482 [+0.614, +6.349] conv=True
+        CONTRAST property-borrower share combined s1: -7.317 pp [-12.710, -1.925] p=0.008
+[   53s] share combined s2 collateral        N= 22,198 events=4,164 G=6,663 lenders_dropped=  0 Q5 vs Q1: -0.877 [-3.407, +1.653] conv=True
+[   53s] share combined s2 insufficient_cash N= 22,198 events=2,709 G=6,663 lenders_dropped=  0 Q5 vs Q1: -1.937 [-3.426, -0.447] conv=True
+[   53s] share combined s2 credit_history    N= 22,198 events=2,052 G=6,663 lenders_dropped=  0 Q5 vs Q1: +1.241 [-0.178, +2.660] conv=True
+[   53s] share combined s2 dti               N= 22,198 events=9,599 G=6,663 lenders_dropped=  0 Q5 vs Q1: +2.125 [-0.148, +4.398] conv=True
+        CONTRAST property-borrower share combined s2: -6.180 pp [-10.925, -1.435] p=0.011
+[   54s] share combined s3 collateral        N= 20,363 events=4,122 G=6,559 lenders_dropped=205 Q5 vs Q1: -1.581 [-4.013, +0.852] conv=True
+[   54s] share combined s3 insufficient_cash N= 19,895 events=2,701 G=6,398 lenders_dropped=274 Q5 vs Q1: +0.415 [-1.371, +2.201] conv=True
+[   54s] share combined s3 credit_history    N= 20,959 events=2,035 G=6,508 lenders_dropped=233 Q5 vs Q1: +0.497 [-0.927, +1.921] conv=True
+[   54s] share combined s3 dti               N= 21,832 events=9,515 G=6,618 lenders_dropped=155 Q5 vs Q1: +1.487 [-0.590, +3.564] conv=True
+        CONTRAST property-borrower share combined s3: -3.150 pp [-7.434, +1.135] p=0.150
+SE consistency (influence-function vs delta method): max rel diff 0.0077
+done in 54s; model rows 672; all logits converged: True

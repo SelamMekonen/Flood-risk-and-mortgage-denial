@@ -1,0 +1,33 @@
+source                                                      item                                                                                                                                                     value
+  HMDA                                                    source                                                                                       CFPB HMDA Data Browser API, states=CA&years=2024 (LAR, all actions)
+  HMDA                                            raw file bytes                                                                                                                                                 388479673
+  HMDA                                                  raw rows                                                                                                                                                   1026119
+  HMDA                                      filtered API request                                                                                           rejected: provide-two-or-less-filter-criteria; filtered locally
+   NRI                                                    source                             FEMA National Risk Index v1.20.0 (December 2025), census tracts, ArcGIS feature service item 9da4eeb936544335a6db0cd7a8448a51
+   NRI                                                 CA tracts                                                                                                                                                      9106
+   NRI                                           tract geography                                                                                                                      2021 TIGER/Line (2020 census tracts)
+   NRI                               tracts with POPULATION == 0                                                                                                                                                        11
+   NRI                           tracts with inland EAL rate > 0                                                                                                                                                      9105
+   NRI tracts with coastal = Not Applicable (non-coastal county)                                                                                                                                                      2531
+   NRI                         tracts with coastal EAL rate == 0                                                                                                                                                      5890
+   NRI                          tracts with coastal EAL rate > 0                                                                                                                                                       685
+   ACS                                                    source ACS 2019-2023 5-year, B19013 (median household income) and B01003 (total population), Census table-based Summary File (api.census.gov now requires a key)
+   ACS                                                 CA tracts                                                                                                                                                      9129
+   ACS              tracts with missing/suppressed median income                                                                                                                                                       126
+   ACS      NRI tracts with missing/suppressed ACS median income                                                                                                                                                       103
+   ACS           tracts in ACS but not NRI (all zero-population)                                                                                                                                                        23
+                                                          item         value
+                                                  applications 244346.000000
+                                         originated (action 1) 214010.000000
+                              approved not accepted (action 2)   8038.000000
+                                             denied (action 3)  22298.000000
+                                                   denial rate      0.091256
+                          applications with missing tract (NA)    394.000000
+denied with denial_reason_1 = 1111 Exempt (no reason reported)     31.000000
+                               denied with >=1 reported reason  22267.000000
+                                       denied citing >1 reason   4516.000000
+                                       income <= 0 (thousands)    913.000000
+                                                income missing   2391.000000
+                                 median applicant income (USD) 169000.000000
+                         median applicant income, denied (USD) 140000.000000
+                     median applicant income, not denied (USD) 172000.000000

@@ -1,0 +1,8 @@
+step,rows_remaining,rows_dropped
+raw CA 2024 LAR rows,1026119,0
+"action_taken in {1,2,3}",727911,298208
+loan_purpose == 1 (home purchase),310494,417417
+lien_status == 1 (first lien),297992,12502
+occupancy_type == 1 (principal residence),259312,38680
+construction_method == 1 (site-built),244350,14962
+"total_units in {1,2,3,4}",244346,4

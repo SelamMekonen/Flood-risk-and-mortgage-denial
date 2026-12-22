@@ -1,0 +1,90 @@
+joined applications: (244346, 92); with NRI match: 243,952
+
+[tract groups] inland:
+grp_inland
+Q1    1822
+Q2    1821
+Q3    1821
+Q4    1821
+Q5    1821
+
+[tract groups] coastal:
+grp_coastal
+None    8421
+Q1       137
+Q2       137
+Q3       137
+Q4       137
+Q5       137
+
+[tract groups] combined:
+grp_combined
+Q1    1822
+Q2    1821
+Q3    1821
+Q4    1821
+Q5    1821
+analysis applications (matched tracts only): 243,952; denied 22,222; denied with >=1 reported reason 22,198
+
+Denial rate by flood group:
+ measure group  n_tracts  median_tract_income_tract_weighted  n_applications  n_tracts_with_apps  n_denied  denial_rate  median_applicant_income_usd  median_tract_income_app_weighted  denial_rate_ci_lo  denial_rate_ci_hi
+  inland    Q1      1822                         82,609.5000           41405                1708      3844       0.0928                 153,000.0000                       96,563.0000             0.0901             0.0957
+  inland    Q2      1821                         96,031.0000           51005                1774      4666       0.0915                 168,000.0000                      111,597.0000             0.0890             0.0940
+  inland    Q3      1821                         99,471.0000           50951                1773      4596       0.0902                 177,000.0000                      111,121.0000             0.0877             0.0927
+  inland    Q4      1821                         99,796.5000           52696                1795      4820       0.0915                 175,000.0000                      111,014.0000             0.0890             0.0940
+  inland    Q5      1821                         94,730.5000           47895                1784      4296       0.0897                 169,000.0000                      105,059.0000             0.0872             0.0923
+ coastal  None      8421                         93,490.0000          230190                8190     20993       0.0912                 166,000.0000                      106,235.0000             0.0900             0.0924
+ coastal    Q1       137                        117,211.0000            3196                 131       324       0.1014                 233,000.0000                      117,223.0000             0.0914             0.1123
+ coastal    Q2       137                        110,961.5000            2702                 133       253       0.0936                 231,000.0000                      123,837.0000             0.0832             0.1052
+ coastal    Q3       137                        117,791.0000            2487                 127       212       0.0852                 230,000.0000                      127,336.0000             0.0749             0.0969
+ coastal    Q4       137                        106,175.5000            2679                 129       210       0.0784                 238,000.0000                      118,297.0000             0.0688             0.0892
+ coastal    Q5       137                        136,376.0000            2698                 124       230       0.0852                 267,000.0000                      138,165.0000             0.0753             0.0964
+combined    Q1      1822                         82,500.0000           41552                1712      3871       0.0932                 152,000.0000                       96,522.0000             0.0904             0.0960
+combined    Q2      1821                         96,336.0000           51221                1773      4665       0.0911                 169,000.0000                      112,500.0000             0.0886             0.0936
+combined    Q3      1821                         98,863.5000           50895                1773      4604       0.0905                 177,000.0000                      110,438.0000             0.0880             0.0930
+combined    Q4      1821                         99,875.0000           52476                1794      4809       0.0916                 175,000.0000                      111,014.0000             0.0892             0.0941
+combined    Q5      1821                         95,075.0000           47808                1782      4273       0.0894                 170,000.0000                      105,059.0000             0.0869             0.0920
+
+Share of denied applications citing each reason (any of reasons 1-4):
+ measure group  n_denied_with_reason  property_or_insurance  collateral  mortgage_insurance_denied  borrower_credit   dti  employment  credit_history  insufficient_cash  unverifiable_info  incomplete  other
+  inland    Q1                  3842                  0.205       0.202                      0.003            0.572 0.406       0.040           0.089              0.126              0.127       0.110  0.130
+  inland    Q2                  4662                  0.186       0.184                      0.002            0.598 0.436       0.039           0.086              0.124              0.128       0.108  0.127
+  inland    Q3                  4586                  0.186       0.184                      0.002            0.602 0.439       0.035           0.096              0.123              0.131       0.105  0.128
+  inland    Q4                  4817                  0.184       0.183                      0.001            0.596 0.438       0.034           0.095              0.126              0.124       0.115  0.125
+  inland    Q5                  4291                  0.190       0.188                      0.002            0.581 0.439       0.031           0.097              0.111              0.123       0.124  0.119
+ coastal    Q1                   323                  0.248       0.248                      0.000            0.560 0.430       0.028           0.059              0.127              0.099       0.096  0.139
+ coastal    Q2                   253                  0.233       0.229                      0.004            0.589 0.451       0.040           0.075              0.162              0.087       0.087  0.138
+ coastal    Q3                   212                  0.241       0.236                      0.005            0.575 0.429       0.028           0.094              0.127              0.104       0.113  0.104
+ coastal    Q4                   209                  0.287       0.287                      0.000            0.507 0.349       0.010           0.096              0.110              0.120       0.115  0.153
+ coastal    Q5                   230                  0.343       0.343                      0.000            0.491 0.413       0.013           0.057              0.091              0.157       0.109  0.078
+ coastal  None                 20971                  0.185       0.183                      0.002            0.593 0.433       0.036           0.094              0.122              0.127       0.113  0.126
+combined    Q1                  3869                  0.204       0.201                      0.003            0.572 0.404       0.040           0.089              0.128              0.127       0.110  0.131
+combined    Q2                  4661                  0.186       0.184                      0.002            0.598 0.436       0.038           0.086              0.123              0.129       0.109  0.127
+combined    Q3                  4594                  0.186       0.184                      0.002            0.602 0.439       0.035           0.094              0.124              0.129       0.104  0.128
+combined    Q4                  4806                  0.184       0.184                      0.001            0.596 0.439       0.034           0.095              0.125              0.126       0.115  0.125
+combined    Q5                  4268                  0.189       0.188                      0.002            0.581 0.439       0.032           0.097              0.111              0.122       0.124  0.119
+
+Overall reason shares:
+                   reason  n_citing  share_citing  n_denied_with_reason
+                      dti      9599      0.432426                 22198
+               employment       790      0.035589                 22198
+           credit_history      2052      0.092441                 22198
+               collateral      4164      0.187584                 22198
+        insufficient_cash      2709      0.122038                 22198
+        unverifiable_info      2809      0.126543                 22198
+               incomplete      2493      0.112307                 22198
+mortgage_insurance_denied        44      0.001982                 22198
+                    other      2794      0.125867                 22198
+
+Tract-level correlation with ACS median household income:
+                                  flood_measure  n_tracts  pearson_r  spearman_rho
+                    inland EAL rate (IFLD_ALRB)      9003   0.016852      0.085110
+            coastal EAL rate, all tracts, NA->0      9003   0.025653      0.114295
+               coastal EAL rate, tracts with >0       662   0.011728      0.082339
+                              combined EAL rate      9003   0.019528      0.087981
+      inland EAL $ total (IFLD_EALT) [not used]      9003   0.233806      0.320575
+ coastal EAL $ total, >0 (CFLD_EALT) [not used]       662   0.060651      0.119374
+inland risk index score (IFLD_RISKS) [not used]      9003   0.153386      0.145489
+                     coastal any (>0) indicator      9003   0.104010      0.113646
+
+Figures written to output/figures

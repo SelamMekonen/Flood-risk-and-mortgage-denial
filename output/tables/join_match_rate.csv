@@ -1,0 +1,12 @@
+level,metric,value
+applications,total,244346.0
+applications,with valid 11-digit tract,243952.0
+applications,matched to NRI tract,243952.0
+applications,match rate (of total),0.9983875324335164
+applications,match rate (of valid tract),1.0
+applications,denied: match rate (of total),0.9965916225670464
+tracts,unique tracts in HMDA,8834.0
+tracts,unique tracts matched to NRI,8834.0
+tracts,match rate,1.0
+tracts,NRI CA tracts with zero sample applications,272.0
+applications,matched to ACS tract,243952.0

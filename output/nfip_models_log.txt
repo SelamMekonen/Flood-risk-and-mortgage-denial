@@ -1,0 +1,12 @@
+applications by paid_per_hu group: {'None': 178359, 'Q4': 14822, 'Q1': 14206, 'Q2': 13955, 'Q3': 11752, 'Q5': 10856, 'missing': 2}
+applications by take-up group: {'Q4': 44530, 'Q3': 41581, 'Q2': 40016, 'Q5': 39888, 'Q1': 39856, 'None': 38079, 'missing': 2}
+N1          groups     N=235,809 denied=22,204 clusters=8,829 conv=True | paid_per_hu Q5 vs None: +0.646 [+0.025, +1.268]
+N1          continuous N=235,809 denied=22,204 clusters=8,829 conv=True | paid_per_hu per +1 SD of log(1+x): +0.144 [+0.014, +0.274]
+N2          groups     N=235,809 denied=22,204 clusters=8,829 conv=True | claims_per_hu Q5 vs None: +0.454 [-0.210, +1.118]
+N2          continuous N=235,809 denied=22,204 clusters=8,829 conv=True | claims_per_hu per +1 SD of log(1+x): -0.083 [-0.147, -0.020]
+N3          groups     N=235,809 denied=22,204 clusters=8,829 conv=True | paid_per_hu Q5 vs None: +0.538 [-0.103, +1.179]
+T-inland    groups     N=235,809 denied=22,204 clusters=8,829 conv=True | NRI inland Q5 vs Q1: -0.372 [-0.823, +0.080]
+T-coastal   groups     N=235,809 denied=22,204 clusters=8,829 conv=True | NRI coastal Q5 vs None: +0.645 [-0.589, +1.880]
+T-combined  groups     N=235,809 denied=22,204 clusters=8,829 conv=True | NRI combined Q5 vs Q1: -0.396 [-0.849, +0.056]
+N1-spec1    groups     N=243,952 denied=22,222 clusters=8,834 conv=True | paid_per_hu Q5 vs None: +0.042 [-0.714, +0.798]
+rows 128; all logits converged: True

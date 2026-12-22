@@ -1,0 +1,15 @@
+item,value
+applications,244346.0
+originated (action 1),214010.0
+approved not accepted (action 2),8038.0
+denied (action 3),22298.0
+denial rate,0.09125584212551055
+applications with missing tract (NA),394.0
+denied with denial_reason_1 = 1111 Exempt (no reason reported),31.0
+denied with >=1 reported reason,22267.0
+denied citing >1 reason,4516.0
+income <= 0 (thousands),913.0
+income missing,2391.0
+median applicant income (USD),169000.0
+"median applicant income, denied (USD)",140000.0
+"median applicant income, not denied (USD)",172000.0

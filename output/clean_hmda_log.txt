@@ -1,0 +1,216 @@
+Raw shape: (1026119, 44)
+
+[raw] action_taken:
+action_taken
+1    511270
+3    180539
+4    142155
+6     96647
+5     55626
+2     36102
+8      3196
+7       584
+
+[raw] loan_purpose:
+loan_purpose
+1     463320
+32    178852
+4     138135
+31    124117
+2     120209
+5       1486
+
+[raw] lien_status:
+lien_status
+1    711400
+2    314719
+
+[raw] occupancy_type:
+occupancy_type
+1    915898
+3     93812
+2     16409
+
+[raw] construction_method:
+construction_method
+1    997983
+2     28136
+
+[raw] total_units:
+total_units
+1          990437
+2           19238
+4            5752
+3            5699
+5-24         3640
+25-49         532
+50-99         369
+>149          292
+100-149       160
+
+Row-count waterfall:
+                                     step  rows_remaining  rows_dropped
+                     raw CA 2024 LAR rows         1026119             0
+                  action_taken in {1,2,3}          727911        298208
+        loan_purpose == 1 (home purchase)          310494        417417
+            lien_status == 1 (first lien)          297992         12502
+occupancy_type == 1 (principal residence)          259312         38680
+    construction_method == 1 (site-built)          244350         14962
+                 total_units in {1,2,3,4}          244346             4
+[after filter] action_taken: ['1', '2', '3']
+[after filter] loan_purpose: ['1']
+[after filter] lien_status: ['1']
+[after filter] occupancy_type: ['1']
+[after filter] construction_method: ['1']
+[after filter] total_units: ['1', '2', '3', '4']
+
+action_taken in sample:
+action_taken
+1    214010
+3     22298
+2      8038
+denial rate: 0.0913  (n denied = 22,298)
+
+census_tract length distribution:
+census_tract
+2        394
+11    243952
+census_tract non-11-digit values:
+census_tract
+NA    394
+tract prefix != county_code rows: 0
+rows with missing tract: 394 (0.1612%); among denied: 0.3408%
+
+Missingness by outcome (raw tokens):
+                             variable  denied      n   n_NA  n_Exempt   pct_NA  pct_Exempt  pct_missing_any
+                       property_value       0 222048 1671.0     684.0 0.007525    0.003080         0.010606
+                       property_value       1  22298  596.0      61.0 0.026729    0.002736         0.029465
+                  loan_to_value_ratio       0 222048 3967.0     684.0 0.017866    0.003080         0.020946
+                  loan_to_value_ratio       1  22298  613.0      61.0 0.027491    0.002736         0.030227
+                 debt_to_income_ratio       0 222048 2920.0     684.0 0.013150    0.003080         0.016231
+                 debt_to_income_ratio       1  22298  636.0      61.0 0.028523    0.002736         0.031258
+                               income       0 222048 2197.0       0.0 0.009894    0.000000         0.009894
+                               income       1  22298  194.0       0.0 0.008700    0.000000         0.008700
+property_value OR loan_to_value_ratio       0 222048    NaN       NaN      NaN         NaN         0.023472
+property_value OR loan_to_value_ratio       1  22298    NaN       NaN      NaN         NaN         0.037627
+        property_value OR cltv OR dti       0 222048    NaN       NaN      NaN         NaN         0.030084
+        property_value OR cltv OR dti       1  22298    NaN       NaN      NaN         NaN         0.055341
+Share of all denied rows lost by complete-case on property_value+cltv: 0.0376; on +dti: 0.0553
+
+income (thousands) describe:
+count    241955.000000
+mean        241.834771
+std         628.322914
+min       -4737.000000
+25%         117.000000
+50%         169.000000
+75%         262.000000
+max      200000.000000
+income <= 0: 913; missing: 2,391
+
+debt_to_income_ratio raw values:
+debt_to_income_ratio
+30%-<36%    28227
+50%-60%     28178
+49          21224
+20%-<30%    19690
+48          13276
+44          12843
+47          11991
+42          11430
+46          10999
+43          10614
+45          10207
+41          10116
+40           8906
+39           8385
+38           7469
+37           7018
+>60%         6963
+36           6515
+<20%         5994
+NA           3556
+Exempt        745
+
+Denial-reason code -> label (FFIEC public LAR data dictionary):
+   1 = Debt-to-income ratio
+   2 = Employment history
+   3 = Credit history
+   4 = Collateral
+   5 = Insufficient cash (downpayment, closing costs)
+   6 = Unverifiable information
+   7 = Credit application incomplete
+   8 = Mortgage insurance denied
+   9 = Other
+  10 = Not applicable
+  1111 = Exempt
+
+denial_reason-1 by denied:
+denied                0     1
+denial_reason-1              
+1                     0  8872
+10               221637     0
+1111                411    31
+2                     0   414
+3                     0  1553
+4                     0  3818
+5                     0  1732
+6                     0  1807
+7                     0  2250
+8                     0    13
+9                     0  1808
+
+denial_reason-2 by denied:
+denied                0      1
+denial_reason-2               
+                 222048  17785
+1                     0    676
+2                     0    359
+3                     0    498
+4                     0    307
+5                     0    853
+6                     0    845
+7                     0    196
+8                     0     15
+9                     0    764
+
+denial_reason-3 by denied:
+denied                0      1
+denial_reason-3               
+                 222048  21622
+1                     0     83
+2                     0     18
+3                     0     24
+4                     0     46
+5                     0    119
+6                     0    148
+7                     0     43
+8                     0     15
+9                     0    180
+
+denial_reason-4 by denied:
+denied                0      1
+denial_reason-4               
+                 222048  22208
+1                     0      4
+3                     0      1
+4                     0      4
+5                     0     12
+6                     0     12
+7                     0      9
+8                     0      2
+9                     0     46
+
+Denied rows with zero valid reasons: 31
+Non-denied rows with any reason coded 1-9: 0
+n_reasons among denied:
+n_reasons
+1    17751
+2     3843
+3      583
+4       90
+0       31
+
+Final clean shape: (244346, 58)
+census_tract dtype in output: object; sample ['06059063803', '06037530802', '06013304002']
+Wrote data/processed/hmda_ca_2024_clean.parquet

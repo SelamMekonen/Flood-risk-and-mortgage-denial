@@ -1,0 +1,12 @@
+code,label,short
+1,Debt-to-income ratio,dti
+2,Employment history,employment
+3,Credit history,credit_history
+4,Collateral,collateral
+5,"Insufficient cash (downpayment, closing costs)",insufficient_cash
+6,Unverifiable information,unverifiable_info
+7,Credit application incomplete,incomplete
+8,Mortgage insurance denied,mortgage_insurance_denied
+9,Other,other
+10,Not applicable,not_applicable
+1111,Exempt,exempt

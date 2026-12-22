@@ -1,0 +1,59 @@
+tracts: 9,106; counties: 58
+
+R^2 of flood measure on county dummies:
+ measure                      form                         weighting  n_tracts  n_counties  r2_between_county  within_county_share
+  inland                      rate               tracts (unweighted)      9106          58              0.210                0.790
+  inland                      rate applications (weighted by n apps)      9106          58              0.264                0.736
+  inland     tract percentile rank               tracts (unweighted)      9106          58              0.261                0.739
+  inland     tract percentile rank applications (weighted by n apps)      9106          58              0.343                0.657
+ coastal                      rate               tracts (unweighted)      9106          58              0.050                0.950
+ coastal                      rate applications (weighted by n apps)      9106          58              0.059                0.941
+ coastal     tract percentile rank               tracts (unweighted)      9106          58              0.137                0.863
+ coastal     tract percentile rank applications (weighted by n apps)      9106          58              0.128                0.872
+combined                      rate               tracts (unweighted)      9106          58              0.207                0.793
+combined                      rate applications (weighted by n apps)      9106          58              0.262                0.738
+combined     tract percentile rank               tracts (unweighted)      9106          58              0.261                0.739
+combined     tract percentile rank applications (weighted by n apps)      9106          58              0.343                0.657
+ coastal rate, tracts with >0 only               tracts (unweighted)       685          20              0.070                0.930
+ coastal rate, tracts with >0 only applications (weighted by n apps)       685          20              0.091                0.909
+ coastal    any coastal risk (0/1)               tracts (unweighted)      9106          58              0.134                0.866
+ coastal    any coastal risk (0/1) applications (weighted by n apps)      9106          58              0.124                0.876
+
+[inland] counties with 1 tract: 2; counties covering only one inland group: 2
+[inland] top-5 counties' share of statewide within-county SS: 0.721; top-10: 0.840
+                county_name  n_tracts  n_apps    mean       sd  share_of_statewide_within_ss
+county_fips                                                                                 
+06037           Los Angeles      2495   41188 0.00181  0.00115                         0.409
+06065             Riverside       518   23989 0.00241  0.00133                         0.114
+06071        San Bernardino       466   16200 0.00238  0.00133                         0.102
+06059                Orange       613   15189 0.00142  0.00087                        0.0578
+06085           Santa Clara       408   11054 0.00179 0.000866                        0.0381
+06073             San Diego       736   21038 0.00108 0.000601                        0.0331
+06013          Contra Costa       241    8973 0.00162 0.000902                        0.0243
+06001               Alameda       378   10008 0.00134   0.0007                        0.0231
+
+[coastal] counties with 1 tract: 2; counties covering only one coastal group: 38
+[coastal] top-5 counties' share of statewide within-county SS: 0.878; top-10: 0.995
+             county_name  n_tracts  n_apps     mean       sd  share_of_statewide_within_ss
+county_fips                                                                               
+06037        Los Angeles      2495   41188 3.92e-06 0.000124                         0.305
+06041              Marin        62    1511 0.000313 0.000718                         0.251
+06059             Orange       613   15189 1.61e-05 0.000211                         0.219
+06081          San Mateo       173    3861 4.67e-05 0.000221                        0.0673
+06095             Solano       100    4087 2.67e-05 0.000213                        0.0359
+06023           Humboldt        35     626 9.15e-05 0.000354                        0.0341
+06085        Santa Clara       408   11054 1.02e-05 9.68e-05                        0.0305
+06073          San Diego       736   21038 5.12e-06 6.92e-05                        0.0281
+
+[combined] counties with 1 tract: 2; counties covering only one combined group: 2
+[combined] top-5 counties' share of statewide within-county SS: 0.717; top-10: 0.834
+                county_name  n_tracts  n_apps    mean       sd  share_of_statewide_within_ss
+county_fips                                                                                 
+06037           Los Angeles      2495   41188 0.00181  0.00115                         0.407
+06065             Riverside       518   23989 0.00241  0.00133                         0.112
+06071        San Bernardino       466   16200 0.00238  0.00133                           0.1
+06059                Orange       613   15189 0.00143 0.000892                        0.0596
+06085           Santa Clara       408   11054  0.0018 0.000876                        0.0383
+06073             San Diego       736   21038 0.00108 0.000601                        0.0325
+06013          Contra Costa       241    8973 0.00162   0.0009                        0.0238
+06001               Alameda       378   10008 0.00135 0.000709                        0.0232

@@ -1,0 +1,54 @@
+NRI tracts 9,106; ACS tracts 9,129
+NRI x ACS tract merge:
+nri_acs
+both          9106
+right_only      23
+left_only        0
+ACS-only tracts (not in NRI): 23; tract codes:
+ tract_fips  acs_total_pop  acs_median_hh_income
+06001990000              0                   NaN
+06013990000              0                   NaN
+06015990000              0                   NaN
+06017990000              0                   NaN
+06023990100              0                   NaN
+06037990100              0                   NaN
+06037990200              0                   NaN
+06037990300              0                   NaN
+06041990100              0                   NaN
+06045990100              0                   NaN
+06053990000              0                   NaN
+06059990100              0                   NaN
+06061990000              0                   NaN
+06073990100              0                   NaN
+06075980401              0                   NaN
+06075990100              0                   NaN
+06075990200              0                   NaN
+06079990000              0                   NaN
+06081990100              0                   NaN
+06083990000              0                   NaN
+06087990100              0                   NaN
+06097990100              0                   NaN
+06111990100              0                   NaN
+
+Join match rate:
+       level                                      metric         value
+applications                                       total 244346.000000
+applications                   with valid 11-digit tract 243952.000000
+applications                        matched to NRI tract 243952.000000
+applications                       match rate (of total)      0.998388
+applications                 match rate (of valid tract)      1.000000
+applications               denied: match rate (of total)      0.996592
+      tracts                       unique tracts in HMDA   8834.000000
+      tracts                unique tracts matched to NRI   8834.000000
+      tracts                                  match rate      1.000000
+      tracts NRI CA tracts with zero sample applications    272.000000
+applications                        matched to ACS tract 243952.000000
+
+Unmatched valid tracts: 0
+Empty DataFrame
+Columns: [census_tract, n_apps, tract_population_hmda, in_acs]
+Index: []
+
+NRI tracts with no sample applications: 272; POPULATION==0: 11; tract code 99xxxx (water): 0; median POPULATION 2644
+
+Wrote joined file: (244346, 92)

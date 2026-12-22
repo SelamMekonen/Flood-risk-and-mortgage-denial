@@ -1,0 +1,58 @@
+2020 CA tracts in relationship file: 9,129; NRI tracts not in it: 0
+residential claims 2000-2024: 13,573 records, $298,004,633 net paid; in NRI tracts after allocation: $296,869,405
+residential policies in force 2024-07-01: 159,108 records, 174,196 policies; in NRI tracts: 173,740
+                                       dataset       vintage          paid  paid_claim  records  paid_share  paid_claim_share  records_share  policies  policies_share
+0                 claims 2000-2024 residential    2000 tract  0.000000e+00         0.0        1      0.0000            0.0000         0.0001       NaN             NaN
+1                 claims 2000-2024 residential    2010 tract  5.275007e+07      1759.0     2615      0.1770            0.2014         0.1927       NaN             NaN
+2                 claims 2000-2024 residential    2020 tract  2.441193e+08      6953.0    10920      0.8192            0.7960         0.8045       NaN             NaN
+3                 claims 2000-2024 residential  missing code  1.135228e+06        23.0       37      0.0038            0.0026         0.0027       NaN             NaN
+4     policies in force 2024-07-01 residential    2010 tract           NaN         NaN     2756         NaN               NaN         0.0173    3566.0          0.0205
+5     policies in force 2024-07-01 residential    2020 tract           NaN         NaN   155896         NaN               NaN         0.9798  170174.0          0.9769
+6     policies in force 2024-07-01 residential  missing code           NaN         NaN      454         NaN               NaN         0.0029     454.0          0.0026
+7     policies in force 2024-07-01 residential     unmatched           NaN         NaN        2         NaN               NaN         0.0000       2.0          0.0000
+8               claims 2000-2024 all occupancy    2000 tract  0.000000e+00         0.0        1      0.0000            0.0000         0.0001       NaN             NaN
+9               claims 2000-2024 all occupancy    2010 tract  7.171809e+07      2166.0     3112      0.1814            0.2132         0.2003       NaN             NaN
+10              claims 2000-2024 all occupancy    2020 tract  3.212659e+08      7953.0    12365      0.8125            0.7829         0.7959       NaN             NaN
+11              claims 2000-2024 all occupancy  missing code  2.418999e+06        40.0       58      0.0061            0.0039         0.0037       NaN             NaN
+12  policies in force 2024-07-01 all occupancy    2010 tract           NaN         NaN     3019         NaN               NaN         0.0174    3829.0          0.0203
+13  policies in force 2024-07-01 all occupancy    2020 tract           NaN         NaN   169664         NaN               NaN         0.9798  183942.0          0.9771
+14  policies in force 2024-07-01 all occupancy  missing code           NaN         NaN      472         NaN               NaN         0.0027     472.0          0.0025
+15  policies in force 2024-07-01 all occupancy     unmatched           NaN         NaN        2         NaN               NaN         0.0000       2.0          0.0000
+              nfip_measure nri_measure  spearman  n_tracts  residential_only
+0              paid_per_hu      inland     0.053      9048              True
+1              paid_per_hu     coastal     0.175      9048              True
+2              paid_per_hu    combined     0.060      9048              True
+3            claims_per_hu      inland     0.051      9048              True
+4            claims_per_hu     coastal     0.176      9048              True
+5            claims_per_hu    combined     0.058      9048              True
+6          policies_per_hu      inland     0.017      9048              True
+7          policies_per_hu     coastal     0.199      9048              True
+8          policies_per_hu    combined     0.023      9048              True
+9       paid_per_hu_allocc      inland     0.040      9048             False
+10      paid_per_hu_allocc     coastal     0.191      9048             False
+11      paid_per_hu_allocc    combined     0.047      9048             False
+12    claims_per_hu_allocc      inland     0.039      9048             False
+13    claims_per_hu_allocc     coastal     0.191      9048             False
+14    claims_per_hu_allocc    combined     0.047      9048             False
+15  policies_per_hu_allocc      inland     0.001      9048             False
+16  policies_per_hu_allocc     coastal     0.221      9048             False
+17  policies_per_hu_allocc    combined     0.009      9048             False
+   nri_group nri_measure  n_tracts  share_any_paid_claim  mean_paid_per_hu  median_policies_per_hu  mean_policies_per_hu
+0         Q1      inland      1822                0.1921           12.7012                  0.0014                0.0251
+1         Q2      inland      1821                0.2306           14.3115                  0.0016                0.0111
+2         Q3      inland      1821                0.2367           18.8439                  0.0016                0.0100
+3         Q4      inland      1821                0.2608           26.4632                  0.0017                0.0103
+4         Q5      inland      1821                0.2466           48.7352                  0.0015                0.0113
+5       None     coastal      8421                0.2148           18.8157                  0.0014                0.0123
+6         Q1     coastal       137                0.3358           52.7376                  0.0042                0.0081
+7         Q2     coastal       137                0.4307           64.8769                  0.0049                0.0176
+8         Q3     coastal       137                0.4380          136.6839                  0.0083                0.0225
+9         Q4     coastal       137                0.5036           95.0880                  0.0113                0.0308
+10        Q5     coastal       137                0.5985          112.7695                  0.0304                0.0658
+11        Q1    combined      1822                0.1899           12.0025                  0.0014                0.0254
+12        Q2    combined      1821                0.2284           14.0150                  0.0016                0.0102
+13        Q3    combined      1821                0.2339           18.7172                  0.0016                0.0095
+14        Q4    combined      1821                0.2647           27.8217                  0.0017                0.0105
+15        Q5    combined      1821                0.2499           48.5191                  0.0016                0.0122
+groups: {'paid_per_hu': {'None': 6928, 'Q2': 424, 'Q3': 424, 'Q1': 424, 'Q4': 424, 'Q5': 424, 'missing': 58}, 'claims_per_hu': {'None': 6928, 'Q2': 424, 'Q4': 424, 'Q1': 424, 'Q3': 424, 'Q5': 424, 'missing': 58}, 'policies_per_hu': {'None': 2349, 'Q1': 1342, 'Q4': 1340, 'Q5': 1340, 'Q3': 1339, 'Q2': 1338, 'missing': 58}}
+GATE (positive Spearman with combined NRI): PASS

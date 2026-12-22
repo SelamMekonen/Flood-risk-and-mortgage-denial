@@ -1,0 +1,21 @@
+item,value
+matched applications,243952.0
+originated loans,213809.0
+"originated, rate spread 'NA'",1616.0
+"originated, rate spread 'Exempt'",666.0
+pricing sample (numeric rate spread),211527.0
+mean rate spread (bps),15.563866012376668
+median rate spread (bps),12.2
+p1 rate spread (bps),-161.60000000000002
+p99 rate spread (bps),233.6
+inland Q1: loans / mean spread (bps),35912 / 16.69
+inland Q2: loans / mean spread (bps),44296 / 14.03
+inland Q3: loans / mean spread (bps),44267 / 14.19
+inland Q4: loans / mean spread (bps),45593 / 15.63
+inland Q5: loans / mean spread (bps),41459 / 17.61
+coastal None: loans / mean spread (bps),199567 / 15.74
+coastal Q1: loans / mean spread (bps),2739 / 13.07
+coastal Q2: loans / mean spread (bps),2338 / 14.91
+coastal Q3: loans / mean spread (bps),2161 / 11.25
+coastal Q4: loans / mean spread (bps),2353 / 13.86
+coastal Q5: loans / mean spread (bps),2369 / 10.14

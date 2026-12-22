@@ -1,0 +1,39 @@
+tracts: 9,106; counties: 58; tracts with >=1 application: 8,834; applications: 243,952
+
+Variance decomposition (R^2 on county dummies = between-county share):
+ measure                         weighting  n_tracts  n_counties  r2_on_county_dummies  within_county_share  total_sd  pooled_within_county_sd
+  inland      tracts, unweighted (primary)      9106          58                0.2097               0.7903  0.001055                0.0009383
+  inland tracts weighted by n applications      8834          58                0.2637               0.7363  0.001046                0.0008972
+ coastal      tracts, unweighted (primary)      9106          58               0.05028               0.9497 0.0001203                0.0001172
+ coastal tracts weighted by n applications      8834          58               0.05862               0.9414 8.235e-05                 7.99e-05
+combined      tracts, unweighted (primary)      9106          58                0.2072               0.7928  0.001064                 0.000947
+combined tracts weighted by n applications      8834          58                 0.262                0.738   0.00105                0.0009019
+
+Inland (IFLD_ALRB): top 10 counties by mean
+   county_name  n_tracts  n_apps    mean       sd     p25     p75      min     max
+       Trinity         4      76 0.00334 0.000817 0.00328 0.00374  0.00212 0.00386
+        Sierra         1      16 0.00319      NaN 0.00319 0.00319  0.00319 0.00319
+          Lake        21     549 0.00318  0.00105 0.00234  0.0036  0.00191 0.00594
+          Napa        40     690 0.00261  0.00117 0.00185 0.00301 0.000365 0.00573
+        Sonoma       121    3050 0.00251  0.00113 0.00172 0.00318 0.000676 0.00676
+        Plumas         7     133 0.00247   0.0012 0.00173 0.00285  0.00117 0.00468
+        Tehama        14     425 0.00241  0.00122 0.00158 0.00274  0.00143 0.00566
+     Riverside       518   23989 0.00241  0.00133 0.00151 0.00304 0.000554 0.00807
+San Bernardino       466   16200 0.00238  0.00133 0.00149 0.00309 0.000252 0.00755
+      Siskiyou        16     264 0.00237  0.00105 0.00163  0.0026  0.00106 0.00495
+
+Inland (IFLD_ALRB): bottom 10 counties by mean
+county_name  n_tracts  n_apps     mean       sd      p25      p75      min     max
+       Yolo        53    1472  0.00101 0.000512 0.000543  0.00147 0.000227 0.00252
+     Fresno       225    7094 0.000969 0.000394   0.0007  0.00116 0.000244 0.00315
+ Stanislaus       112    3826 0.000921 0.000604  0.00058 0.000937 0.000205 0.00332
+       Kern       236    7631 0.000901 0.000537 0.000578  0.00104 0.000143  0.0035
+      Kings        31    1347 0.000895 0.000395 0.000619    0.001 0.000426 0.00214
+     Colusa         6     108 0.000894 0.000325  0.00063  0.00105 0.000493 0.00132
+San Joaquin       174    7062 0.000854 0.000481 0.000472  0.00114 0.000181 0.00295
+      Glenn         8     143 0.000853 0.000173 0.000719 0.000958 0.000629 0.00114
+ Sacramento       363   13687 0.000735 0.000333  0.00051 0.000895 0.000165 0.00266
+     Sutter        21     621 0.000651 0.000168 0.000566 0.000761 0.000385  0.0011
+
+Counties with a single tract (no within-county variation): Sierra, Alpine
+Coastal: counties with any tract > 0: 20 of 58
